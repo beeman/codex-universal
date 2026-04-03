@@ -185,7 +185,7 @@ RUN --mount=type=cache,target=/root/.npm \
 
 ### BUN ###
 
-ARG BUN_VERSION=1.2.14
+ARG BUN_VERSION=1.3.11
 RUN --mount=type=cache,target=/root/.cache/mise \
     mise use --global "bun@${BUN_VERSION}" \
     && mise cache clear || true

@@ -80,7 +80,7 @@ Generated for the OpenAI dev Docker image
 | zip | N/A | apt.ubuntu.com | apt | Varies (Debian/Ubuntu ecosystem) |
 | zlib1g | N/A | apt.ubuntu.com | apt | Varies (Debian/Ubuntu ecosystem) |
 | zlib1g-dev | N/A | apt.ubuntu.com | apt | Varies (Debian/Ubuntu ecosystem) |
-| bun | 1.2.10 | https://github.com/oven-sh/bun | curl+unzip | MIT |
+| bun | 1.3.11 | https://github.com/oven-sh/bun | curl+unzip | MIT |
 | go | 1.23.8 | https://golang.org/dl/ | curl+tar | BSD-3-Clause |
 | gradle | 8.14 | https://services.gradle.org | curl+unzip | Apache-2.0 |
 | bazelisk | 1.26.0 | https://github.com/bazelbuild/bazelisk | curl | Apache-2.0 |

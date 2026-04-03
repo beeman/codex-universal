@@ -61,7 +61,7 @@ The following environment variables can be set to configure runtime installation
 
 In addition to the packages specified in the table above, the following packages are also installed:
 
-- `bun`: 1.2.10
+- `bun`: 1.3.11
 - `bazelisk` / `bazel`
 - `erlang`: 27.1.2
 - `elixir`: 1.18.3

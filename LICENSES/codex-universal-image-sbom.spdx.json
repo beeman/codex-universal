@@ -785,7 +785,7 @@
     {
       "name": "bun",
       "SPDXID": "SPDXRef-Package-bun",
-      "versionInfo": "1.2.10",
+      "versionInfo": "1.3.11",
       "downloadLocation": "https://github.com/oven-sh/bun",
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
